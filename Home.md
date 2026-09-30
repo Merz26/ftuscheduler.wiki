@@ -1,3 +1,4 @@
+# Last updated: Sep 30 2026
 # Privacy Policy & Terms of Service
 
 ---
